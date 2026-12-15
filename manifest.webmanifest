@@ -1,9 +1,9 @@
 {
-  "name": "الجامد · AL GAMED",
-  "short_name": "AL GAMED",
+  "name": "+90",
+  "short_name": "+90",
   "description": "تنظيم ماتش الكورة الأسبوعي: الحضور، الفرق، التشكيلة وضربات الجزاء",
   "lang": "ar",
-  "dir": "rtl",
+  "dir": "ltr",
   "id": "./",
   "start_url": "./",
   "scope": "./",
